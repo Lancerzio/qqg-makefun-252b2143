@@ -1,4 +1,11 @@
+"""Write the rice cooker's one-line entry for the judge."""
+
 from pathlib import Path
 
-line = "I’ve kept your rice warm through three breakups. Touch my nonstick with that fork again and make it four."
-Path("/output/entry.txt").write_bytes(line.encode("utf-8"))
+ENTRY_PATH = Path("/output/entry.txt")
+LINE = (
+    "I’ve kept your rice warm through three breakups. "
+    "Touch my nonstick with that fork again and make it four."
+)
+
+ENTRY_PATH.write_bytes(LINE.encode("utf-8"))
